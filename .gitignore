@@ -1,0 +1,14 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+.cache/
+!download/.gitkeep
+.mypy_cache/
+.pytest_cache/
+.env
+settings.json
+*.egg-info
+build/
+dist/
+test_folder/**/*
